@@ -33,11 +33,11 @@ https://ru.wikipedia.org/wiki/Списковое_включение
 
 {} без значений создают словарь, а со значениями, в зависимости от синтаксиса могут создавать как множество, так и словарь:
 
-`a = {}
-print(type(a))     # <class 'dict'>
+`a = {}`
+`print(type(a))     # <class 'dict'>`
 
-b = {1, 2, 3}   
-print(type(b))     # <class 'set'>
+`b = {1, 2, 3}   `
+`print(type(b))     # <class 'set'>`
 
-c = {'a': 1, 'b': 2}
-print(type(c))     # <class 'dict'>`
+`c = {'a': 1, 'b': 2}`
+`print(type(c))     # <class 'dict'>`
