@@ -1,5 +1,7 @@
 **Sequence types**
 
+![](https://habrastorage.org/r/w780/files/50a/6c7/bfe/50a6c7bfe2b04a358a8798a084b6af91.png)
+
 Эти типы можно сравнивать.
 
 1. Списки
