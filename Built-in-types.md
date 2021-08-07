@@ -57,3 +57,6 @@ https://ru.wikipedia.org/wiki/Списковое_включение
 `for elm in list(my_list):`
     	`# Теперь можете удалять и добавлять элементы в исходный список my_list,`
     	`# так как итерация идет по его копии.`
+
+
+![](https://habrastorage.org/r/w780/files/d06/466/2fb/d064662fbe514de592dbd45c4db46976.png)
