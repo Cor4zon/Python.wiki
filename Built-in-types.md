@@ -81,3 +81,8 @@ https://ru.wikipedia.org/wiki/Списковое_включение
 
 `my_list = [1, [2, 3], 4]`
 `my_set = set(my_list)   # TypeError: unhashable type: 'list'`
+
+
+[TimeComplexity](https://wiki.python.org/moin/TimeComplexity)
+
+[complexitypython](https://www.ics.uci.edu/~pattis/ICS-33/lectures/complexitypython.txt)
