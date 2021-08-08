@@ -164,3 +164,6 @@ key=funcname (начиная с Python 2.4) — сортировка с помо
 my_list = [2, 5, 1, 7, 3]
 my_list = my_list.sort()
 print(my_list)          # None
+
+
+![](https://habrastorage.org/r/w780/files/be6/e54/3a9/be6e543a942a45d6b80480c946deb583.png)
