@@ -94,9 +94,13 @@ https://ru.wikipedia.org/wiki/Списковое_включение
 Примечание: Nonе соответствует опущенному значению по-умолчанию. То есть [:2] становится slice(None, 2), а [1::2] становится slice(1, None, 2).
 
 `person = ("John", "Jones", "May", 12, 2000)`
+
 `NAME, BIRTHDAY = slice(None, 2), slice(2, None)`
+
 `print(person[NAME], person[BIRTHDAY])`
 
 `my_list = [1, 2, 3, 4, 5, 6, 7]`
+
 `EVEN = slice(1, None, 2)`
+
 `print(my_list[EVEN])`
