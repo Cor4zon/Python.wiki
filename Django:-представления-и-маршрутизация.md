@@ -167,3 +167,33 @@ def new(request):
     return HttpResponsePermanentRedirect("/contacts")
 ```
 
+
+# Статусные коды - это круто
+
+![](https://sun9-70.userapi.com/impg/ofonVjj5BYaatkWQt_NSp257BZxNXc9ZZ74pIg/ATCo-c1mF_8.jpg?size=455x502&quality=96&sign=7e002b5b963e8d96f2708916fd27b1fd&type=album)
+
+
+```python
+from django.http import *
+ 
+def m304(request):
+    return HttpResponseNotModified()
+ 
+def m400(request):
+    return HttpResponseBadRequest("<h2>Bad Request</h2>")
+ 
+def m403(request):
+    return HttpResponseForbidden("<h2>Forbidden</h2>")
+ 
+def m404(request):
+    return HttpResponseNotFound("<h2>Not Found</h2>")
+ 
+def m405(request):
+    return HttpResponseNotAllowed("<h2>Method is not allowed</h2>")
+ 
+def m410(request):
+    return HttpResponseGone("<h2>Content is no longer here</h2>")
+ 
+def m500(request):
+    return HttpResponseServerError("<h2>Something is wrong</h2>")
+```
