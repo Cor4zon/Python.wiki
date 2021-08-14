@@ -1,4 +1,4 @@
 django intoduction
 
 
-[django: введение]()
+[django: введение](https://github.com/Cor4zon/Python/wiki/Django:-введение)
