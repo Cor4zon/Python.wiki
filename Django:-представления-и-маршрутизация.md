@@ -115,3 +115,55 @@ urlpatterns = [
 
 example:
 
+```python
+def about(request, category="cat"):
+    # первый параметр, название ключа который нужно извлечь из строки запроса
+    # второй параметр - значение по умолчанию
+    productid = request.GET.get("productid", 15)
+    output = "Info about product {0} in category {1}".format(productid, category)
+    return HttpResponse(output)
+
+
+def contacts(request):
+    name = request.GET.get("name", "Boris")
+    phone = request.GET.get("phone", 234543543)
+    return HttpResponse("This is contact name:{0}, phone:{1}".format(name, phone))
+```
+
+
+#Переадресация
+
+Когда документ перемещают с одного адреса на другой мы можем воспользоваться механизмом переадресации, чтобы указать пользователям и поисковику, что документ теперь доступен на новом адресе.
+
+Переадресация бывает **временная** и **постоянная**
+
+Для создания временной переадресации применяют класс **HttpResponeRedirect** 
+
+для создания постоянной переадресации применяют класс 
+**HttpResponePermanentRedirect**
+
+Пример,
+
+```python
+def index(request):
+    return HttpResponse('Hello new brave world!')
+
+
+def about(request, category="cat"):
+    # первый параметр, название ключа который нужно извлечь из строки запроса
+    # второй параметр - значение по умолчанию
+    # productid = request.GET.get("productid", 15)
+    # output = "Info about product {0} in category {1}".format(productid, category)
+    # return HttpResponse(output)
+    return HttpResponseRedirect("/index")
+
+def contacts(request):
+    name = request.GET.get("name", "Boris")
+    phone = request.GET.get("phone", 234543543)
+    return HttpResponse("This is contact name:{0}, phone:{1}".format(name, phone))
+
+
+def new(request):
+    return HttpResponsePermanentRedirect("/contacts")
+```
+
