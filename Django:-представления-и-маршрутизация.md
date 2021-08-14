@@ -54,4 +54,14 @@ def users(request, id, name):
 ```
 
 
+Тут самое вкусное это регулярные выражения
 
+```python
+from django.urls import re_path
+from firstapp import views
+ 
+urlpatterns = [
+    re_path(r'^products/(?P<productid>\d+)/', views.products),
+    re_path(r'^users/(?P<id>\d+)/(?P<name>\D+)/', views.users),
+]
+```
