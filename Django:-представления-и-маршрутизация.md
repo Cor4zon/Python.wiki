@@ -14,7 +14,7 @@
 
 у функции path есть недостаток. если мы опечатаемся и, например, поставим слеш в конце url'a - **все сломается**
 
--[](https://sun9-76.userapi.com/impg/r2T7dokvCy3m9cxU6FHAVZbQycN93LS9du0Rcg/qhxl388c8A0.jpg?size=718x296&quality=96&sign=acf61501250bd3506785daa1bbffb0e9&type=album)
+![](https://sun9-76.userapi.com/impg/r2T7dokvCy3m9cxU6FHAVZbQycN93LS9du0Rcg/qhxl388c8A0.jpg?size=718x296&quality=96&sign=acf61501250bd3506785daa1bbffb0e9&type=album)
 
 
 функция re_path помогает избежать этого. эта функция поддерживает работу с регулярными выражениями.
