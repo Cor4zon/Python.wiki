@@ -10,9 +10,21 @@ helloProject:
 
 **settings.py** - содержит настройки конфигурации проекта.
 
+
+
+
 **urls.py** - содержит шаблоны URL-адресов, по сути определяем систему маршрутизации проекта
 
 **wsgi.py** - содержит свойства конфигурации WSGI (Web Server Gateway Inerface). Он используется при развертывании проекта.
 
 
+Проект запускается на выполнение командой 
 
+`python manage.py runserver`
+
+
+результат:
+
+![](https://sun9-29.userapi.com/impg/vOLwWRfzVKxvD4Anwkh77Ai0z-SdFGoculhzMQ/KUyutZQfo_M.jpg?size=807x137&quality=96&sign=d2dbd36d7803b028032ae8d4f4a10707&type=album)
+
+![](https://sun9-16.userapi.com/impg/UtFIqEa1y9ROVS9czBJsZQ2iUno3RUOKO5U3XA/1AvhzKYdW_0.jpg?size=708x517&quality=96&sign=c986f6df0a23a307d3c9da28e00cc763&type=album)
