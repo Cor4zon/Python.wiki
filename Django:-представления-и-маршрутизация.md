@@ -20,4 +20,18 @@
 функция re_path помогает избежать этого. эта функция поддерживает работу с регулярными выражениями.
 
 
+## Очередность маршрутов 
 
+Система проверяет соответствие запроса маршруту поочередно начиная с первого и до последнего (сверху вниз). Поэтому более общие маршруты должны находится внизу.
+
+Пример:
+
+`from django.urls import path`
+`from django.urls import re_path`
+`from firstapp import views`
+ 
+`urlpatterns = [`
+    `re_path(r'^about/contact/', views.contact),`
+    `re_path(r'^about', views.about),`
+    `path('', views.index),`
+`]`
