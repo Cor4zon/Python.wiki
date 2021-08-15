@@ -4,3 +4,10 @@
 [django: введение](https://github.com/Cor4zon/Python/wiki/Django:-введение)
 
 [django: представления и маршрутизация](https://github.com/Cor4zon/Python/wiki/Django:-представления-и-маршрутизация)
+
+
+
+[Django in PyCharm](https://stackoverflow.com/questions/23870365/how-to-set-up-a-django-project-in-pycharm)
+
+
+Было бы неплохо запускать все кнопкой, а не через терминал.
