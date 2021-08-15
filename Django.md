@@ -10,4 +10,4 @@
 [Django in PyCharm](https://stackoverflow.com/questions/23870365/how-to-set-up-a-django-project-in-pycharm)
 
 
-Было бы неплохо запускать все кнопкой, а не через терминал.
+[Было](https://github.com/Cor4zon/Python/issues/12) бы неплохо запускать все кнопкой, а не через терминал.
