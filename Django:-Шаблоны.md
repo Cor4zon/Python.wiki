@@ -32,3 +32,30 @@ from django.template.response import TemplateResponse
 def index(request):
     return TemplateResponse(request,  "firstapp/home.html")
 ```
+
+
+# Передача данных в шаблоны
+
+Супер важное преимущество шаблонов в том, что мы можем передать в них данные, которые генерируются динамически в представлениях. Причем есть много способов сделать это.
+
+Для самых простых данных применяется простая пара фигурных скобок.
+
+```
+{{ название объекта }}
+```
+
+### Пример: нужно передать две переменные из представления
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Hello Django</title>
+</head>
+<body>
+    <h2>{{ header }}</h2>
+    <p>{{ message }}</p>
+</body>
+</html>
+```
