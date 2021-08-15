@@ -227,9 +227,58 @@ TEMPLATES = [
 - Переменная **OPTIONS** указывает, какие обработчики (процессоры) будут использоваться при обработке шаблонов.
 
 
+# Расширение шаблонов
+
+Базовый шаблон (base.html) - это что-то вроде суперкласса. 
+Что-то вроде наследования для html, нужно чтобы переопределенять разные html страницы на основе уже существующей. а когда что-то нужно поменять мы меняем одну и меняются все и сразу. 
+
+**base.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>{% block title %}Default title{% endblock title %}</title>
+</head>
+<body>
+    <h1>{% block header %}{% endblock header %}</h1>
+    <div>{% block content%}{% endblock content %}</div>
+    <div>Footer</div>
+</body>
+</html>
+```
 
 
+возьмем блок titile. 
 
+Когда другие шаблоны будут применять данный шаблон, то они могут определить для блока title какое-то свое содержимое.
+
+
+Применяется базовый шаблон следующим образом:
+
+```html
+{% extends "base.html" %}
+{% block title %}Index{% endblock title %}
+{% block header %}Главная{% endblock header %}
+```
+
+Все просто и понятно.
+
+Еще пример
+
+```html
+{% extends "base.html" %}
+{% block title %}About{% endblock title %}
+{% block header %}О сайте{% endblock header %}
+ 
+{% block content %}
+<p>Wilkommen!</p>
+<p>Ni hao!</p>
+{% endblock content %}
+```
+
+Таким образом, если нам потребуется изменить структуру всех веб-страниц сайта, добавить новые элементы или убрать старые, то достаточно будет изменить один базовый шаблон.
 
 
 
