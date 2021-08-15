@@ -124,7 +124,35 @@ html лежит в **template**
 ![](https://sun9-60.userapi.com/impg/GgT6Gr6CAhrJKwHZW0-rw9ADNzjC14zUWZi2Qw/-ZmR3LbHXXA.jpg?size=216x181&quality=96&sign=87a149be4097e282d1656d287404c4af&type=album)
 
 
+Чтобы использовать статические файлы в шаблоне нужно указать такую строку.
 
+{% load static %}
+
+Это указывается в самом начале после тэга DOCTYPE.
+
+
+в конце settings.py нужно добавить
+
+STATICFILES_DIRS = [
+    os.path.join(BASE_DIR, 'static'),
+]
+
+
+```html
+<!DOCTYPE html>
+{% load static %}
+<html>
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href={% static "css/styles.css" %} />
+    <title>Hello Django</title>
+</head>
+<body>
+    <h1>Another image</h1>
+    <img src={% static "images/eddy.jpeg"%} alt="Stones along the river" >
+</body>
+</html>
+```
 
 
 
