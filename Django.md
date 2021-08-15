@@ -7,8 +7,7 @@
 
 [django: шаблоны](https://github.com/Cor4zon/Python/wiki/Django:-Шаблоны)
 
-
-
+[django: формы](https://github.com/Cor4zon/Python/wiki/Django:-формы)
 
 ## useful
 
