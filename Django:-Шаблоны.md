@@ -196,6 +196,42 @@ urlpatterns = [
 ```
 
 
+# Конфигурация шаблонов
+
+За конфигурацию шаблонов в проекте отвечает переменная **TEMPLATES** в файле **setting.py**
+
+```python
+TEMPLATES = [
+    {
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',
+        'DIRS': [],
+        'APP_DIRS': True,
+        'OPTIONS': {
+            'context_processors': [
+                'django.template.context_processors.debug',
+                'django.template.context_processors.request',
+                'django.contrib.auth.context_processors.auth',
+                'django.contrib.messages.context_processors.messages',
+            ],
+        },
+    },
+]
+```
+
+- Переменная **BACKEND** указывает, что надо использовать шаблоны Django
+
+- Переменная **DIRS** указывает на каталоги в проекте, которые будут содержать шаблоны
+
+- Переменная **APP_DIRS** при значении True указывает, что поиск шаблонов будет производиться не только в самой папке, указанной в параметре DIRS, но и в ее подкаталогах. Если такое поведение недопустимо, то можно установить значение False.
+
+- Переменная **OPTIONS** указывает, какие обработчики (процессоры) будут использоваться при обработке шаблонов.
+
+
+
+
+
+
+
 
 
 
