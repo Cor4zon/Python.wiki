@@ -9,6 +9,8 @@
 
 [django: формы](https://github.com/Cor4zon/Python/wiki/Django:-формы)
 
+[django: модели](https://github.com/Cor4zon/Python/wiki/Django:-модели)
+
 ## useful
 
 [Django in PyCharm](https://stackoverflow.com/questions/23870365/how-to-set-up-a-django-project-in-pycharm)
