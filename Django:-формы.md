@@ -59,15 +59,68 @@ def index(request):
 <tr><th><label for="id_age">Age:</label></th><td><input type="number" name="age" required id="id_age" /></td></tr>
 ```
 
+## Получение POST-запроса
+
+**index.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Django Forms</title>
+</head>
+<body>
+    <form method="POST">
+        {% csrf_token %}
+    <table>
+        {{ form }}
+    </table>
+    <input type="submit" value="Send" >
+</form>
+</body>
+</html>
+```
+
+# Типы полей и формы
+
+[Для ознакомления.](https://metanit.com/python/django/4.2.php)
 
 
+# Настройка поля и ее полей
+
+**label** позволяет установить текстовую метку, которая отображается рядом с полем. Она стоит по умолчанию (как название поля).
 
 
+**widget** задает виджет, который будет использоваться для генерации html разметки. по умолчанию - это **forms.widgets.TextInput**, иногда бывает полезно задать что-то другое, например, **forms.Textarea**
 
 
+**initial** - устанавливает значение по умолчанию
 
 
+**field_order**:
 
 
+С помощью свойства field_order можно переопределить порядок, как в классе формы:
 
+```python
+class UserForm(forms.Form):
+    name = forms.CharField()
+    age = forms.IntegerField()
+    field_order = ["age", "name"]
+```
+
+
+или
+
+```python
+def index(request):
+    userform = UserForm(field_order = ["age", "name"])
+    return render(request, "index.html", {"form": userform})
+```
+
+
+**help_text**
+
+устанавливает подсказку рядом с полем ввода
 
