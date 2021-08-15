@@ -124,3 +124,8 @@ def index(request):
 
 устанавливает подсказку рядом с полем ввода
 
+
+
+# Валидация данных
+
+[Подробно](https://metanit.com/python/django/4.4.php)
