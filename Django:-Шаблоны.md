@@ -154,5 +154,49 @@ STATICFILES_DIRS = [
 </html>
 ```
 
+# TemplateView
+
+Если в ответ на запрос нужно просто отправить html страницу для этого не обязательно использовать функцию-представлений.
+
+Можно сразу пульнуть html код, обрабатывать же ничего не надо...
+
+Чтобы это сделать просто меняем **urls.py** следующим образом
+
+
+```python
+from django.views.generic import TemplateView
+from firstapp import views
+
+
+urlpatterns = [
+    path('', views.index, name='home'),     # третий параметр (дополнительный) определяет имя маршрута
+
+    re_path(r'^about/', TemplateView.as_view(template_name='firstapp/about.html')),
+    re_path(r'^contact/', TemplateView.as_view(template_name='firstapp/contact.html')),
+    path('admin/', admin.site.urls),
+]
+```
+
+
+## Передача параметров в шаблон с помощью **TemplateView**
+
+для этого в функции **as_view** нужно использовать доп. параметр **extra_context**.
+
+на вход он так же как и **context** в **render** принимает словарь.
+
+```python
+    re_path(r'^about/', TemplateView.as_view(template_name='firstapp/about.html', extra_context={'info': 'О ля ля'})),
+```
+
+Теперь html может использовать переданные параметры.
+Это делается с помощью двойных фигурных скобок.
+
+```html
+    <h2>{{info}}</h2>
+```
+
+
+
+
 
 
