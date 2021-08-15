@@ -100,3 +100,31 @@ def index(request):
 
 
 ![](https://sun9-31.userapi.com/impg/2TfMIrbp69CsBELLJ0WJ2BBGkIzukDAhJUkELw/JoBoIF5T4WE.jpg?size=715x415&quality=96&sign=2830a1989f0f0af1e4b6c12e6f547efb&type=album)
+
+
+Того же самого можно добиться с помощью класса TemplateRespone:
+
+```python
+return TemplateResponse(request,  "index.html", data)
+```
+
+
+# Статический файлы
+
+Веб-приложение почти всегда использует какие-то статические файлы.
+
+**Статические файлы** - это те, которые сервер получает в неизмененном виде (например, картинки, файлы стилей css, скрипты js). **Динамические** это те, которые сервер обрабатывает (php/python)
+
+
+
+html лежит в **template**
+
+статические файлы лежат в **static** (css в подкаталоге css, картинки в images и тд). Подобным образом создаются каталоги и для других типов файлов.
+
+![](https://sun9-60.userapi.com/impg/GgT6Gr6CAhrJKwHZW0-rw9ADNzjC14zUWZi2Qw/-ZmR3LbHXXA.jpg?size=216x181&quality=96&sign=87a149be4097e282d1656d287404c4af&type=album)
+
+
+
+
+
+
