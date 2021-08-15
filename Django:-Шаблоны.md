@@ -59,3 +59,44 @@ def index(request):
 </body>
 </html>
 ```
+
+**функцию-обработчик надо переписать следующим образом**
+
+```python
+def index(request):
+    data = {"header": "Hello Django", "message": "Welcome to Python"}
+    return render(request, "index.html", context=data)
+```
+
+добавляется третий параметр в функцию render также называемый _контекстом_
+
+в качесвте значения для _контекста_ передается словарь.
+
+## Передача сложных данных
+
+```html
+<body>
+    <h1>Hello from Home.html!</h1>
+    <h3>{{header}}</h3>
+    <h3>Name: {{user.name}} Age: {{user.age}}</h3>
+    <h3>Street {{addres.0}}, house: {{addres.1}}, flat: {{addres.2}}</h3>
+    <h3>Langs: {{langs.0}}, {{langs.1}}, {{langs.2}}, {{langs.3}}</h3>
+</body>
+```
+
+```python
+def index(request):
+    # data = {'name': 'Robert', 'phone': 78981941}
+    # третий параметр еще называется контекстом
+    header = "Info about person"
+    langs = ["English", "Dutch", "French", "Japanese"]
+    user = {'name': 'Tom', 'age':18}
+    addres = ("Сиреневая", 10, 3)
+
+    data = {"header": header, "user": user, "langs": langs, "addres": addres}
+    return render(request, 'firstapp/home.html', context=data)
+```
+
+
+
+![](https://sun9-31.userapi.com/impg/2TfMIrbp69CsBELLJ0WJ2BBGkIzukDAhJUkELw/JoBoIF5T4WE.jpg?size=715x415&quality=96&sign=2830a1989f0f0af1e4b6c12e6f547efb&type=album)
