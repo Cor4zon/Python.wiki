@@ -5,7 +5,12 @@
 
 [django: представления и маршрутизация](https://github.com/Cor4zon/Python/wiki/Django:-представления-и-маршрутизация)
 
+[django: шаблоны](https://github.com/Cor4zon/Python/wiki/Django:-Шаблоны)
 
+
+
+
+## useful
 
 [Django in PyCharm](https://stackoverflow.com/questions/23870365/how-to-set-up-a-django-project-in-pycharm)
 
