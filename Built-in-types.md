@@ -39,25 +39,27 @@ https://ru.wikipedia.org/wiki/Списковое_включение
 
 {} без значений создают словарь, а со значениями, в зависимости от синтаксиса могут создавать как множество, так и словарь:
 
-`a = {}`
-`print(type(a))     # <class 'dict'>`
+```python
+a = {}
+print(type(a))     # <class 'dict'>
 
-`b = {1, 2, 3}   `
-`print(type(b))     # <class 'set'>`
+b = {1, 2, 3}   
+print(type(b))     # <class 'set'>
 
-`c = {'a': 1, 'b': 2}`
-`print(type(c))     # <class 'dict'>`
-
+c = {'a': 1, 'b': 2}
+print(type(c))     # <class 'dict'>
+```
 
 
 **Возможная ошибка:** Не меняйте количество элементов коллекции в теле цикла во время итерации по этой же коллекции! — Это порождает не всегда очевидные на первый взгляд ошибки.
 
 Чтобы этого избежать подобных побочных эффектов, можно, например, итерировать копию коллекции:
 
-`for elm in list(my_list):`
-    	`# Теперь можете удалять и добавлять элементы в исходный список my_list,`
-    	`# так как итерация идет по его копии.`
-
+```python
+for elm in list(my_list):
+    	# Теперь можете удалять и добавлять элементы в исходный список my_list,
+    	# так как итерация идет по его копии.
+```
 
 ![](https://habrastorage.org/r/w780/files/d06/466/2fb/d064662fbe514de592dbd45c4db46976.png)
 
@@ -79,8 +81,10 @@ https://ru.wikipedia.org/wiki/Списковое_включение
 
 Если Ваша коллекция содержит изменяемые элементы (например список списков), то ее нельзя конвертировать в не изменяемую коллекцию, так как ее элементы могут быть только не изменяемыми!
 
-`my_list = [1, [2, 3], 4]`
-`my_set = set(my_list)   # TypeError: unhashable type: 'list'`
+```python
+my_list = [1, [2, 3], 4]
+my_set = set(my_list)   # TypeError: unhashable type: 'list'
+```
 
 
 [TimeComplexity](https://wiki.python.org/moin/TimeComplexity)
@@ -93,46 +97,51 @@ https://ru.wikipedia.org/wiki/Списковое_включение
 
 Примечание: Nonе соответствует опущенному значению по-умолчанию. То есть [:2] становится slice(None, 2), а [1::2] становится slice(1, None, 2).
 
-`person = ("John", "Jones", "May", 12, 2000)`
+```python
+person = ("John", "Jones", "May", 12, 2000)
 
-`NAME, BIRTHDAY = slice(None, 2), slice(2, None)`
+NAME, BIRTHDAY = slice(None, 2), slice(2, None)
 
-`print(person[NAME], person[BIRTHDAY])`
+print(person[NAME], person[BIRTHDAY])
 
-`my_list = [1, 2, 3, 4, 5, 6, 7]`
+my_list = [1, 2, 3, 4, 5, 6, 7]
 
-`EVEN = slice(1, None, 2)`
+EVEN = slice(1, None, 2)
 
-`print(my_list[EVEN])`
-
+print(my_list[EVEN])
+```
 
 ## С помощью срезов можно менять (добавлять/удалять) часть последовательности
 
 <# изменение части последовательности с помощью срезов`
 
-`my_list = [1, 2, 3, 4, 5, 6, 7]`
+```python
 
-`print(my_list)`
+my_list = [1, 2, 3, 4, 5, 6, 7]
 
-`my_list[1:3] = [20, 30]`
+print(my_list)
 
-`print(my_list)`
+my_list[1:3] = [20, 30]
 
-`my_list[1:4] = [0]  # важно: передаем итерируемый объект`
+print(my_list)
 
-`print(my_list)`
+my_list[1:4] = [0]  # важно: передаем итерируемый объект
 
-`my_list[2:] = [6, 6, 7, 77]`
+print(my_list)
 
-`print(my_list)`
+my_list[2:] = [6, 6, 7, 77]
 
+print(my_list)
+```
 
-`# также можно удалять часть последовательности`
+# также можно удалять часть последовательности
 
-`my_list[3:] = []`
+```python
 
-`print(my_list)>
+my_list[3:] = []
 
+print(my_list)>
+```
 
 Когда мы обращаемся к одному элементу по индексу. По несуществующему индексу - это может вызвать ошибку. 
 IndexError.
@@ -161,9 +170,10 @@ key=funcname (начиная с Python 2.4) — сортировка с помо
 
 **Обратите внимание:** Частая ошибка начинающих, которая не является ошибкой для интерпретатора, но приводит не к тому результату, который хотят получить.
 
+```python
 my_list = [2, 5, 1, 7, 3]
 my_list = my_list.sort()
 print(my_list)          # None
-
+```
 
 ![](https://habrastorage.org/r/w780/files/be6/e54/3a9/be6e543a942a45d6b80480c946deb583.png)
